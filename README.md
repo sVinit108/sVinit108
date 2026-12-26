@@ -25,7 +25,8 @@ I also like work that ends up deployed, especially where AI can improve public s
 
 ## 🛠️ Projects
 
-- **FIR Automation System** (M.Tech thesis) –  Built and deployed a multilingual FIR automation system using a fine-tuned LLM. Pilot tested at **four Police Stations for 3 Months**. It captures statements live, generates and summarizes FIRs, and predicts BNS sections in Marathi, with fully offline, on-premise deployment.
+- **FIR Automation System** (M.Tech thesis) –  Built and deployed a multilingual FIR automation system using a fine-tuned LLM. Pilot tested at **four Police Stations for 3 Months**. Enables live statement capture and completes FIR generation, summarization, and BNS section prediction in Marathi
+within 2.5 minutes; supports fully offline, secure on-premise deployment and all official Marathi font scripts.
 - **Document Intelligence Platform** – Offline document understanding with local LLMs for OCR, information extraction, semantic search and question answering over multimodal documents.
 - **ScratchLLM** – A GPT-style transformer implemented from scratch to understand language model architecture and training.
 
